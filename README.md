@@ -8,11 +8,12 @@ Planora is a premium, high-fidelity event planning and management platform built
 
 Here is a curated view of the main screens demonstrating Planora's premium dark glassmorphism interface:
 
-| **Attendee Home Screen** | **Event Details** | **QR Ticket View** |
+| **Vendor Dashboard** | **JazzCash Payment Simulation** | **QR Ticket View** |
 |:---:|:---:|:---:|
-| ![Attendee Home Screen](ss/Attendee%20Home%20Screen.jpg) | ![Event Details](ss/Event%20Details.jpg) | ![My Tickets](ss/My%20Tickets.jpg) |
+| ![Vendor Dashboard](ss/Vendor%20Dashboard.jpg) | ![JazzCash Payment Screen](ss/JazzCash%20Payment%20Screen.jpg) | ![My Tickets](ss/My%20Tickets.jpg) |
 | **Organizer Analytics** | **PlanoraAI Groq Chat** | **Admin Control Panel** |
 | ![Organizer Dashboard](ss/Organizer%20Dashboard.jpg) | ![PlanoraAI Chat Screen](ss/PlanoraAI%20Chat%20Screen.jpg) | ![Admin Dashboard](ss/Admin%20Dashboard.jpg) |
+
 
 <details>
 <summary><b>🔍 View Full Gallery (All 18 Screens)</b></summary>

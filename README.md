@@ -4,9 +4,18 @@ Planora is a premium, high-fidelity event planning and management platform built
 
 ---
 
-## 📸 Screenshots Showcase
+## 📸 Screenshots & Preview
 
-Here is a visual tour of Planora's user experience, showcasing the premium glassmorphic UI across all screens.
+Here is a curated view of the main screens demonstrating Planora's premium dark glassmorphism interface:
+
+| **Attendee Home Screen** | **Event Details** | **QR Ticket View** |
+|:---:|:---:|:---:|
+| ![Attendee Home Screen](ss/Attendee%20Home%20Screen.jpg) | ![Event Details](ss/Event%20Details.jpg) | ![My Tickets](ss/My%20Tickets.jpg) |
+| **Organizer Analytics** | **PlanoraAI Groq Chat** | **Admin Control Panel** |
+| ![Organizer Dashboard](ss/Organizer%20Dashboard.jpg) | ![PlanoraAI Chat Screen](ss/PlanoraAI%20Chat%20Screen.jpg) | ![Admin Dashboard](ss/Admin%20Dashboard.jpg) |
+
+<details>
+<summary><b>🔍 View Full Gallery (All 18 Screens)</b></summary>
 
 ### 🏁 App Initialization & Auth Flow
 | **Onboarding Screen** | **Login Screen** | **Registration Screen** |
@@ -49,6 +58,9 @@ Here is a visual tour of Planora's user experience, showcasing the premium glass
 |:---:|:---:|
 | ![Admin Dashboard](ss/Admin%20Dashboard.jpg) | ![Admin Users Tab](ss/Admin%20Users%20Tab.jpg) |
 | Global statistics, total bookings, and system health. | View and search users database to assign/revoke roles. |
+
+</details>
+
 
 ---
 

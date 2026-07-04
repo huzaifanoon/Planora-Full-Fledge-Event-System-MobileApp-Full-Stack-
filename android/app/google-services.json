@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "519554142913",
+    "project_id": "planora-accd3",
+    "storage_bucket": "planora-accd3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:519554142913:android:435d6afd81483d456a3a40",
+        "android_client_info": {
+          "package_name": "com.example.madfinal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "519554142913-17mlr0pf9p1db9ou7lq9jh216n6l0uod.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8uq5h4lL1tYoF_Bha0y-BlaF_hXTEUvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "519554142913-17mlr0pf9p1db9ou7lq9jh216n6l0uod.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "519554142913-u0r40goknv6s6jc0uhut0305529frj8q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.planora"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:519554142913:android:3fa40408fc07fae86a3a40",
+        "android_client_info": {
+          "package_name": "com.example.planora"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "519554142913-pk8u5ksmfob0orv438tomgn4r7bkrt89.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.planora",
+            "certificate_hash": "7a64f875e98d41d7c0414d61a11fa35f17c24b61"
+          }
+        },
+        {
+          "client_id": "519554142913-17mlr0pf9p1db9ou7lq9jh216n6l0uod.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8uq5h4lL1tYoF_Bha0y-BlaF_hXTEUvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "519554142913-17mlr0pf9p1db9ou7lq9jh216n6l0uod.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "519554142913-u0r40goknv6s6jc0uhut0305529frj8q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.planora"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
